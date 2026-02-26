@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "z9HAWXulwAE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Fady Ramy\\zeft\\UserManagementAPI\\UserManagementAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Fady Ramy\\.nuget\\packages\\microsoft.aspnetcore.openapi\\8.0.0\\microsoft.aspnetcore.openapi.8.0.0.nupkg.sha512",
+    "C:\\Users\\Fady Ramy\\.nuget\\packages\\microsoft.openapi\\1.4.3\\microsoft.openapi.1.4.3.nupkg.sha512"
+  ],
+  "logs": []
+}
